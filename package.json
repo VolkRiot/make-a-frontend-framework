@@ -2,7 +2,7 @@
   "name": "htmlTemplates",
   "version": "1.0.0",
   "main": "index.js",
-  "author": "mfrachet <marvin.frachet@zenika.com>",
+  "author": "misha",
   "license": "MIT",
   "scripts": {
     "build": "rm -rf build/ && parcel build index.js -d build/",
