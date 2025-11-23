@@ -1,10 +1,13 @@
+import { h } from "snabbdom/h";
+
 const createElement =
   (tagName) =>
   (strings, ...args) => ({
-    type: tagName,
-    template: strings.reduce(
-      (acc, string, i) => acc + string + (args[i] || ""),
-      ""
+    type: "element",
+    template: h(
+      tagName,
+      {},
+      strings.reduce((acc, string, i) => acc + string + (args[i] || ""), "")
     ),
   });
 
